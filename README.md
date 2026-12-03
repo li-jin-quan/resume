@@ -21,17 +21,17 @@
 
 ## About this version
 
-This is the **public, redacted** version of my resume. The original (Chinese, with internal headhunter branding) is only shared directly with recruiters and employers on request.
+This is the **public** version of my resume — the same copy I send to recruiters and hiring managers, with the employer name left as *on request*.
 
-> **Last updated:** 2026-11-04
+> **Last updated:** 2026-12-03
 
-**Privacy redactions applied** (via PyMuPDF redaction — text fully removed, not just visually masked):
-- Personal phone number: masked
-- Original email replaced with my public GitHub-linked address
-- Internal headhunter footer ("内部资料，请勿泄漏") removed from every page
+**Privacy redactions applied:**
+- Personal phone number: not included
+- Contact is my public GitHub-linked address and Telegram
+- Employer name: left as "on request"
 
 **Credential accuracy**:
-- All qualifications listed are verifiable (GitHub Security Advisories GHSA-6ffw-f7m6-gpxj and GHSA-q7v9-x93c-xqv3 — the latter with assigned CVE-2026-115909; 27 upstream PRs, of which **11 are merged** across 7 repositories: `sonos/tract`, `huggingface/hf-hub`, `zip-rs/zip2`, `tracel-ai/burn`, `daac-tools/vibrato`, `contentauth/c2pa-rs` and `rustsec/advisory-db`; employment history).
+- All qualifications listed are verifiable (GitHub Security Advisory GHSA-q7v9-x93c-xqv3, with assigned CVE-2026-115909; 28 upstream PRs, of which **13 are merged** across 8 repositories: `sonos/tract`, `huggingface/hf-hub`, `huggingface/candle`, `zip-rs/zip2`, `tracel-ai/burn`, `daac-tools/vibrato`, `contentauth/c2pa-rs` and `rustsec/advisory-db`; employment history).
 - **Not counted as wins:** [RustSec #1686](https://github.com/RustSec/rustsec/pull/1686) was closed as a duplicate of an earlier community fix, and `zip-rs/zip2#992` was closed in favour of a different fix. Both are listed on my profile for the record — not as achievements.
 - No certifications are claimed that I do not hold.
 
