@@ -31,7 +31,7 @@ This is the **public** version of my resume — the same copy I send to recruite
 - Employer name: left as "on request"
 
 **Credential accuracy**:
-- All qualifications listed are verifiable (GitHub Security Advisory GHSA-q7v9-x93c-xqv3, with assigned CVE-2026-115909; 28 upstream PRs, of which **13 are merged** across 8 repositories: `sonos/tract`, `huggingface/hf-hub`, `huggingface/candle`, `zip-rs/zip2`, `tracel-ai/burn`, `daac-tools/vibrato`, `contentauth/c2pa-rs` and `rustsec/advisory-db`; employment history).
+- All qualifications listed are verifiable (two GitHub Security Advisories credit me: [GHSA-6ffw-f7m6-gpxj](https://github.com/sonos/tract/security/advisories/GHSA-6ffw-f7m6-gpxj) as reporter, [GHSA-q7v9-x93c-xqv3](https://github.com/zip-rs/zip2/security/advisories/GHSA-q7v9-x93c-xqv3) as remediation developer, the latter with assigned CVE-2026-115909; 28 upstream PRs, of which **13 are merged** across 8 repositories: `sonos/tract`, `huggingface/hf-hub`, `huggingface/candle`, `zip-rs/zip2`, `tracel-ai/burn`, `daac-tools/vibrato`, `contentauth/c2pa-rs` and `rustsec/advisory-db`; employment history).
 - **Not counted as wins:** [RustSec #1686](https://github.com/RustSec/rustsec/pull/1686) was closed as a duplicate of an earlier community fix, and `zip-rs/zip2#992` was closed in favour of a different fix. Both are listed on my profile for the record — not as achievements.
 - No certifications are claimed that I do not hold.
 
